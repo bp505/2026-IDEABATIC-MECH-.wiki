@@ -153,3 +153,44 @@ Unlike the V2 design, which relied on shell flexibility and load transfer into t
 To identify the most suitable material for the V3 cooler, a comparative material analysis was undertaken.
 
 
+[Material selection for 3D.pdf](https://github.com/user-attachments/files/28799536/Material.selection.for.3D.pdf)
+
+
+<img width="896" height="616" alt="Screenshot 2026-06-10 161401" src="https://github.com/user-attachments/assets/63acee4c-fb0b-4cfa-9d81-e304386fcbc1" />
+
+Following the investigation of the available manufacturing methods, additive manufacturing was selected as the most practical solution for the V3 cooler. The next stage of the design process was therefore to identify a suitable material for the redesigned shell.
+
+A material study was undertaken comparing PLA, PETG, ABS, ASA, TPU, and Nylon against a range of criteria including impact resistance, environmental durability, manufacturability, UV resistance, and suitability for operation in the hot and humid environments expected during field deployment.
+
+Of the materials considered, ASA emerged as the most suitable option. It offers significantly improved UV and weather resistance compared to ABS, superior environmental durability compared to PLA and PETG, and good impact resistance while remaining compatible with standard FDM manufacturing processes. As the cooler is intended for outdoor use in regions with high temperatures, humidity, and prolonged sunlight exposure, these properties were considered particularly important.
+
+The primary drawback of ASA is that it is more challenging to print than materials such as PLA or PETG, typically requiring an enclosed printer and tighter process control. However, the improvement in long-term durability and environmental resistance was considered sufficient to justify its selection as the preferred material for the V3 cooler.
+
+
+### Challenges Manufacturing with ASA
+
+Although ASA was identified as the preferred material for the V3 cooler, manufacturing the redesigned shell proved more difficult than initially anticipated.
+
+Unlike PLA and PETG, ASA generally requires an enclosed printer and good ventilation in order to produce reliable prints. The material is more susceptible to warping during printing and produces fumes which are unsuitable for poorly ventilated environments. As a result, not all of the available printers within the Engineering Department were suitable for manufacturing the redesigned components.
+
+A considerable amount of time was spent contacting technicians and visiting various laboratories and workshops across the department in search of suitable printing facilities. While several labs possessed printers capable of handling large parts, many lacked the enclosure or ventilation required for ASA printing. Conversely, some enclosed printers were available, but their build volumes were insufficient for the redesigned cooler components.
+
+This highlighted an interesting practical challenge: although ASA appeared to be the most suitable material from an engineering perspective, access to suitable manufacturing equipment became the limiting factor rather than the material itself.
+
+After discussions with several technicians and research groups, suitable facilities were eventually identified within the Hopkinson Laboratory. The laboratory possessed a dual-extruder Prusa XL system capable of printing ASA components within the required build volume while providing the environmental control necessary for reliable manufacture.
+
+The availability of the Prusa XL ultimately allowed the redesigned components to be manufactured in the preferred material, validating the earlier material selection process and enabling prototype testing to proceed using the intended shell material rather than a substitute.
+
+
+Although a suitable printer was eventually identified within the Hopkinson Laboratory, manufacturing the cooler in ASA proved more challenging than anticipated.
+
+Compared to materials such as PLA and PETG, ASA is considerably less forgiving to print. Successful manufacture requires careful control of build plate adhesion, chamber temperature, cooling, and print settings. Large components are particularly susceptible to warping and detachment from the print bed during long print runs.
+
+The initial print attempt was unsuccessful due to the use of an incorrect build plate surface. A smooth build plate was used instead of the textured plate recommended for ASA, resulting in poor first-layer adhesion. During the print, sections of the component detached from the build plate, ultimately causing the print to fail and requiring maintenance to the printer before further attempts could be made.
+
+Following discussions with the laboratory technicians, the print setup was revised and a textured build plate was used for the second attempt. Adhesion was significantly improved and the print proceeded much more successfully.
+
+This experience highlighted one of the major drawbacks of ASA as a manufacturing material. Although it offers excellent environmental durability and mechanical performance, it requires considerably greater process control than materials such as PLA or PETG. In practice, this means that while ASA may be the technically superior material, successful manufacture is more dependent on access to suitable equipment, correct print settings, and operator experience.
+
+
+
