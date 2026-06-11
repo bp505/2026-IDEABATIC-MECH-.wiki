@@ -48,4 +48,9 @@ As I was investigating how to make the rubber gasket, I came across silicone cau
 
 <img width="290" height="259" alt="image" src="https://github.com/user-attachments/assets/66a68139-587a-4b6c-bd91-79243a1d8c65" />
 
+3D printing however, is reproducible and consistent, so I found the most suitable 3D-printable material to be TPU. The Dyson centre 3D printers did not use TPU, and after running around the department, I found one printer that did use TPU, however it needed repairs so was not usable. Regardless, after discussing with technicians, printing out of TPU would not be suitable for my rubber gasket. 
+Printing using TPU would pull the object when passing through layers. There will be a very poor finish. Due to its small size and thickness, cross-sectional shape, and being hollow, it would be very impractical to print without internal scaffolding, at which point it will be too solid. All of these means the airtight seal will be very negatively affected. Furthermore, after feeling a spool of TPU, it is too hard for what I need and would not be suitable for an airtight seal. 
+I observed an airtight seal for a fluids experiment in the mechanics lab that used rubber sheeting, and this appeared to be the most suitable option. It is soft, airtight, can be cut in the exact shape of the frame, and straightforward to reproduce both here and in Cameroon.
+### Cardboard Prototype
+I decided to make a cardboard prototype to visualise how everything will fit together in 3D. I used the dimensions of last years’ Ideabatic model. I cut the design using a knife and stuck parts together using a hot glue gun. My cardboard prototype design had the opening curving along the top edge and onto the top face.
 
