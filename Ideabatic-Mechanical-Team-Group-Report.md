@@ -1,16 +1,18 @@
-# General Context
-# Project Background
+# Context
 
-The SMILE Go project forms part of the wider SMILE (Sustainable Model for Integrated Logistics Enhancement) initiative developed by IDEABATIC. The overall aim of the project is to improve vaccine distribution and healthcare logistics in low-resource environments by providing a low-cost, robust, and locally manufacturable passive cooling system.
+Immunisation is one of the most effective tools in global public health, yet millions of people in remote communities remain unvaccinated each year, not from lack of supply, but from failures in delivery. Vaccines must be kept within a strict 2-8°C temperature range throughout their journey, but the final leg of that journey, known as the "last mile", is often the most challenging to control.
 
-<img width="510" height="390" alt="image" src="https://github.com/user-attachments/assets/a6093213-ef4a-4b80-886c-d59ddc80819c" />
+Healthcare workers in rural sub-Saharan Africa routinely travel for many hours on foot, by motorcycle, or by boat to reach isolated villages. Standard cool boxes perform poorly in these conditions, maintaining safe temperatures for only a few hours, wholly inadequate for journeys that sometimes span days. Human error during administration, such as leaving lids open further compromises vaccine integrity.
+
+Ideabatic developed SMILE (SMart Last-mILE cooling system) to address these shortcomings directly. Our project contributes to the continued development of SMILE, building on the work of previous Cambridge engineering teams.
+
+<img width="948" height="1431" alt="image" src="https://github.com/user-attachments/assets/4a2d956a-5084-44f7-9f1e-f19b4facb5ef" />
 
 
-Reliable vaccine storage remains a significant challenge in many regions of the world. Existing cold-chain solutions are often expensive, difficult to maintain, or dependent on electrical infrastructure that may not be available in remote communities. The SMILE Go cooler seeks to address this problem through the use of a passive cooling system capable of maintaining safe vaccine storage temperatures without requiring a continuous power supply.
+
+# Technical Summary
 
 A key objective of the project is accessibility. Rather than relying on specialist manufacturing facilities or imported components, the cooler is intended to be manufactured locally using widely available materials, equipment, and skills. This allows production to be adapted to the specific requirements and capabilities of the country in which the cooler is deployed, reducing cost while improving long-term sustainability and maintainability.
-
-
 
 The project is multidisciplinary in nature, involving thermal modelling, vaccine storage considerations, manufacturing engineering, materials selection, product design, and logistics planning. The cooler consists of an insulated outer enclosure, an internal vaccine carousel, and a passive cooling system based around reusable ice packs. Together, these systems are intended to provide a practical and reliable solution for vaccine transportation and temporary storage in challenging environments.
 
