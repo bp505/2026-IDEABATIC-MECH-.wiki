@@ -22,6 +22,7 @@ These were scored across three different criteria: Usability, Insulation, and Ma
 | Window | 4 | 1 | 5 | 10/15 | Easy to use. Very easy to manufacture. Poor insulation — entire row exposed. |
 | Archimedes Screw | 2 | 5 | 1 | 8/15 | Excellent thermal insulation — rotates hole to column, exposes one vial at a time. Difficult to use and manufacture; must be repeated for each column. |
 | Launchpad | 1 | 4 | 2 | 7/15 | Well insulated. Spring-loaded hinged flaps for single-unit access. Very difficult to use and manufacture. |
+
 We decided to separate at this stage to explore more designs individually.
 # Design Development
 ## Shutter Design
