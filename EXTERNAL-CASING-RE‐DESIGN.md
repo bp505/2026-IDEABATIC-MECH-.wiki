@@ -203,5 +203,20 @@ Following discussions with the laboratory technicians, the print setup was revis
 
 This experience highlighted one of the major drawbacks of ASA as a manufacturing material. Although it offers excellent environmental durability and mechanical performance, it requires considerably greater process control than materials such as PLA or PETG. In practice, this means that while ASA may be the technically superior material, successful manufacture is more dependent on access to suitable equipment, correct print settings, and operator experience.
 
+# Final Model
+
+<img width="400" height="500" alt="2" src="https://github.com/user-attachments/assets/623d0b62-9a60-4be1-b15f-b53c00dd8b82" />
+
+<img width="400" height="500" alt="Untitled Project (3)" src="https://github.com/user-attachments/assets/24d1d08f-c3ae-4d14-a5f7-55fa2b58092d" />
+
+<img width="400" height="500" alt="IMG_7455(4)" src="https://github.com/user-attachments/assets/108386ab-c82c-4802-aa72-498a96d9b088" />
 
 
+
+<img width="400" height="500" alt="IMG_7475(4)" src="https://github.com/user-attachments/assets/b9e678d3-ee10-437a-86d8-c88398d9bf1e" />
+
+<img width="450" height="450" alt="IMG_7477(4)" src="https://github.com/user-attachments/assets/67916e7e-0cf4-4553-9dd8-ce9b58323257" />
+
+<img width="400" height="500" alt="IMG_7480(4)" src="https://github.com/user-attachments/assets/4976aca1-d031-47e0-91e4-176edc6f39c4" />
+
+The V3 redesign successfully addressed the primary limitations identified in the V2 cooler. Part count was reduced, structural robustness was improved, assembly complexity was reduced, and a more suitable engineering polymer was selected for field deployment. While challenges were encountered during manufacture, the final design demonstrated the feasibility of producing a robust, locally manufacturable vaccine carrier using widely available additive manufacturing technologies.
