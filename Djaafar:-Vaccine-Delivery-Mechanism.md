@@ -1,6 +1,6 @@
 *Author: Djaafar Saad-Saoud*
 ## Preface
-This document describes the design and development of an improved vaccine access mechanism for the SMILE carrier. Initial design generation was completed in collaboration with Naythan. Subsequent work was carried out independently by the author.
+This document describes the design and development of an improved vaccine access mechanism for the SMILE carrier. Initial design exploration was completed in collaboration with Naythan. Subsequent work was carried out independently by the author.
 # Design Exploration
 ## Improvement Brief
 After discussing SMILE with our partner Kitty, a few key problems were mentioned.
