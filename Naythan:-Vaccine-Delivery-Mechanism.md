@@ -164,7 +164,7 @@ This stage also highlighted the importance of material choice. Standard PLA felt
 
 ### CAD Development
 
-<img width="1111" height="565" alt="image" src="https://github.com/user-attachments/assets/91c8043a-3f12-444e-a3e1-688ee61bab00" />
+<img width="800" height="565" alt="image" src="https://github.com/user-attachments/assets/91c8043a-3f12-444e-a3e1-688ee61bab00" />
 
 Following proof-of-concept testing, I developed the lantern caddy in CAD and integrated it with the existing carousel architecture. The handle was incorporated directly into the carousel, reducing the need for additional components and simplifying assembly.
 
@@ -206,9 +206,7 @@ The relevant files for this work are stored in the project repository. The exact
 
 | Folder / File | Description |
 |---|---|
-| `` | CAD files for the final SMILE GO assembly and lantern caddy mechanism. |
-| `` | Exported STL files used for 3D printing prototype parts. |
-| `Final/Presentation/` | Final presentation slides and supporting visuals. |
+| `20260610-Naythan_Lantern_Design` | CAD files for the final SMILE GO assembly and lantern caddy mechanism. |
 | `Interim/` | Interim presentation material showing earlier concept development and design evaluation. |
 | `Proposal/` | Initial project proposal, early design criteria and team division. |
 
@@ -216,4 +214,37 @@ If a future team continues this work, the most useful starting point is the fina
 
 ## Future Work
 
+The lantern caddy mechanism requires further development before it could be considered field-ready.
+
+The most important next step is full system integration. Due to 3D printing time constraints, the final lantern mechanism was not integrated into a complete fully printed chassis during the project. Now that CAD geometry exists, a future team should print and assemble the complete system to check fit, tolerances and user interaction.
+
+Thermal testing is also essential. The current prototype demonstrates the mechanical concept, but the effect of lifting the carousel on vaccine chamber temperature has not been quantified. Future testing should measure temperature rise during repeated retrieval cycles and compare this with alternative door-based mechanisms.
+
+Further improvements should include:
+
+- Adding a locking feature for transport
+- Testing repeated lifting cycles for wear and durability
+- Checking whether the stopper feature is strong enough under misuse
+- Testing the mechanism with representative vaccine vial sizes
+- Conducting user trials with healthcare workers or simulated users
+- Comparing PLA Tough+ with PETG, ASA or other more field-suitable materials
+
+Manufacturing recommendations from this project:
+
+- Bambu P2S printers gave the most reliable and high-quality prints.
+- PLA Tough+ performed noticeably better than standard PLA for handle durability.
+- Sport Mode was useful for rapid prototyping, giving faster prints without a severe quality penalty.
+- Extreme Mode was less useful, as quality reduction became more noticeable.
+- Low infill is suitable for early fit checks, but higher infill should be used around the handle and load-bearing regions.
+
 ## Lessons Learned
+
+A key lesson from this work was the value of challenging the initial framing of the problem. Early discussions suggested a spring-loaded door as a possible solution, but investigating the underlying user need led to a broader question: whether a spring or door was needed at all. This helped shift the project towards a simpler lift-out retrieval mechanism.
+
+The project also reinforced the importance of learning from everyday objects. Inspiration came not only from formal medical products, but also from mechanisms observed in daily life, such as the self-closing gate in the University Library. This encouraged a more open design process and helped identify passive mechanical solutions that reduced part count.
+
+Rapid prototyping was particularly valuable. Retrofitting the lantern idea onto an existing SMILE GO prototype allowed the concept to be tested quickly before investing time in detailed CAD. This reduced development risk and gave confidence that the interaction was feasible.
+
+The main practical limitation was manufacturing time. Large 3D prints created a serious bottleneck, especially when prints failed or when multiple team members required access to the same printers. Future teams should plan print queues early and use small-scale prototypes wherever possible before committing to full-size prints.
+
+Finally, conflicting CAD workflow with Onshape vs Solidworks had a major effect on progress. Imported or converted geometry was often harder to modify than native feature-based SolidWorks models. For future development, it would be worth rebuilding critical parts as clean, editable SolidWorks files so that dimensions, tolerances and interfaces can be changed more easily.
