@@ -165,7 +165,7 @@ Of the materials considered, ASA emerged as the most suitable option. It offers 
 The primary drawback of ASA is that it is more challenging to print than materials such as PLA or PETG, typically requiring an enclosed printer and tighter process control. However, the improvement in long-term durability and environmental resistance was considered sufficient to justify its selection as the preferred material for the V3 cooler.
 
 
-### Challenges Manufacturing with ASA
+### Challenges Associated With Manufacturing with ASA
 
 Although ASA was identified as the preferred material for the V3 cooler, manufacturing the redesigned shell proved more difficult than initially anticipated.
 
@@ -211,3 +211,18 @@ This experience highlighted one of the major drawbacks of ASA as a manufacturing
 
 The V3 redesign successfully addressed the primary limitations identified in the V2 cooler. Part count was reduced, structural robustness was improved, assembly complexity was reduced, and a more suitable engineering polymer was selected for field deployment. While challenges were encountered during manufacture, the final design demonstrated the feasibility of producing a robust, locally manufacturable vaccine carrier using widely available additive manufacturing technologies.
 
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Feature | V2 | V3
+-- | -- | --
+Material | PLA | ASA
+Wall thickness | 1 mm | 3 mm
+Main assemblies | Many segmented parts | 3 sub-assemblies
+Printer target | Large format required | 256×256×256 mm
+Fasteners | Adhesive + rivets | Reduced
+Structural philosophy | Foam load sharing | Shell load bearing
+
+</body></html><!--EndFragment-->
+</body>
+</html>
