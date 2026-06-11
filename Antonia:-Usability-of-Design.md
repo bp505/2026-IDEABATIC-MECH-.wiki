@@ -60,8 +60,6 @@ There are also some objective that I thought it would be important to check that
 
 ## 3.1 Review Method
 
-Describe how existing concepts and previous designs were analysed.
-
 The SMILE Go is a fairly advanced prototype. It served as a smaller more portable version of its larger parent product the SMart Last MILE cooling system. Previously, there had not been much testing int he usbaility of the preovious one. eitehr the deisng featrue were just taken from the original an made to fit the size or they were chosen abritrarily. This meant that thee was now any opportunity to rectify this.
 
 ---
@@ -205,50 +203,11 @@ Several carousel concepts were generated to explore different methods of indexin
 
 <img width="960" height="540" alt="turner concepts" src="https://github.com/user-attachments/assets/364dd8d9-1aa6-41d9-bc37-d3e4d9f802dc" />
 
-
-### Concept 1
-
-This design came about since a ring is easier to grip and matches with the prefences of raised profiles. It is also able to sit flush to make it less susceptible to damage if it is dropped.
-
-### Concept 2
-
-Brief description and rationale.
-
-### Concept 3
-
-Brief description and rationale.
-
-### Concept 4
-
-Brief description and rationale.
-
-### Concept 5
-
-Brief description and rationale.
-
 ---
 
 ## 6.3 Concept Evaluation and Selection
 
-The concepts were evaluated against the usability requirements and their ability to support efficient vaccine retrieval.
-
-![Carousel Selection Matrix](images/carousel_selection_matrix.png)
-
-### Evaluation Criteria
-
-- Ease of indexing
-- User feedback
-- Ease of manufacture
-- Reliability
-- User error prevention
-
-### Selected Concept
-
-Describe chosen carousel concept.
-
-### Justification
-
-The selected carousel concept provided the most effective balance between usability and functionality. The design improved indexing accuracy, reduced the likelihood of selecting the incorrect vaccine position, and incorporated feedback mechanisms that could be easily interpreted in busy vaccination environments. The concept also demonstrated strong manufacturability and integration potential with the wider assembly.
+The concepts were evaluated against the usability requirements and their ability to support efficient vaccine retrieval. The selected carousel concept provided the most effective balance between usability and functionality. The design improved indexing accuracy, reduced the likelihood of selecting the incorrect vaccine position, and incorporated feedback mechanisms that could be easily interpreted in busy vaccination environments. The concept also demonstrated strong manufacturability and integration potential with the wider assembly.
 
 ---
 
@@ -274,22 +233,6 @@ The carrying and attachment system was designed to support transportation in rem
 A range of carrying and attachment concepts were explored to investigate different methods of transporting the vaccine carrier and integrating additional equipment.
 
 <img width="960" height="540" alt="backpack concepts" src="https://github.com/user-attachments/assets/fee5b5a5-75d1-4449-8084-af7af06b9011" />
-
-### Concept 1
-
-Brief description and rationale.
-
-### Concept 2
-
-Brief description and rationale.
-
-### Concept 3
-
-Brief description and rationale.
-
-### Concept 4
-
-Brief description and rationale.
 
 ---
 
