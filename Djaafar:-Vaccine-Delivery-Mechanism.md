@@ -66,3 +66,7 @@ For my CAD model, I matched my dimensions to Ben’s new main body design, so th
 <img width="794" height="388" alt="image" src="https://github.com/user-attachments/assets/aaa936cf-8409-4fbe-b3c8-d0683e689c84" />
 
 Following this, I measured and cut out the rubber sheeting for both components into the correct shape using hand tools. I wiped down the surfaces of the magnetic strips using isopropanol, then smeared impact glue across the four surfaces I would bond, spreading the glue evenly using a small wooden spatula. After leaving some time for the glue to dry, the pieces are stuck together, and pressure is applied using a heavy block and bodyweight. I then left some parts under a heavy block for a few hours to strengthen the adhesive further.
+
+<img width="826" height="280" alt="image" src="https://github.com/user-attachments/assets/e9db4ae5-608a-499e-9740-5b9b040375a5" />
+
+The top surface of my 3D print features two small holes designed to insert torsional springs. . The appropriate angle to use would be 45° as 90° is the rest position. I would have liked to print a combination of the lid with my access mechanism to be able to test the different spring diameters and select the most appropriate spring to ensure it self-closes well but remains easy to open. However, such a print would take approximately a day, and there was a bottleneck with access to 3D printers at this stage, so I was unable to print this combination.
