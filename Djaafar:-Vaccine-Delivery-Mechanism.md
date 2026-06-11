@@ -59,3 +59,6 @@ I decided to make a cardboard prototype to visualise how everything will fit tog
 ### CAD Prototype and 3D Print
 For my CAD model, I matched my dimensions to Ben’s new main body design, so that it is possible to assimilate into one product. I noticed he had a horizontal bar on one of the top edges of the main body, and although this was not for the delivery mechanism, I thought this could easily be replicated to another edge and therefore be used for the delivery mechanism. The top face of the main body, excluding the section where the cooling container is accessed is very narrow so it wouldn’t be practical or useful to have the opening extend to the top face. To incorporate Ben’s design, I decided to alter my design to hinge about the top bar and close onto the side under the action of gravity and springs. I also designed recesses for magnetic strips and the central insulating material (foam) container.
 
+<img width="303" height="251" alt="image" src="https://github.com/user-attachments/assets/e3cf233e-24ae-4e92-8b87-1fad40f66bd1" />
+
+3D printing was difficult as they were very frequently occupied in this period, and each print takes a very long time. I managed to 3D print mine after some days checking the Dyson centre. After 3D printing, I cut and stuck adhesive-backed magnetic strips into the recesses.
