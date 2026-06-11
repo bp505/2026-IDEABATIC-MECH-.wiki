@@ -66,21 +66,7 @@ This change allowed the CAD model to be migrated from Onshape to SOLIDWORKS. Alt
 
 The transition to SOLIDWORKS introduced several new design challenges. Existing CAD files had to be converted, reassembled, and reviewed to fully understand the interaction between the structural, thermal, and manufacturing features of the cooler. During this process, several limitations of the V2 design were identified, forming the basis for the V3 redesign.
 
-The primary objectives of the V3 redesign were:
 
-Improve structural durability and impact resistance.
-Reduce the number of individual parts and assembly operations.
-Improve manufacturability using widely available additive manufacturing methods.
-Improve suitability for production in low-resource environments.
-Increase product robustness and service life.
-Maintain compatibility with the existing thermal architecture and vaccine storage system.
-
-
-The primary modifications were to integrate the separate components into 3 primary sub=assemblies, the upper, lower, and carousel to reduce the complexity of the manufacture of the product, and eliminate the need of extra fasteners and tools. 
-
-
-This however lead to drawbacks regarding the physical footprint of the model, The V2 cooler has a footprint of 280x280 which execeds the maximum print bed size of many commonly available printers, e.g the Creality Ender 3 / Ender 5 with a bed size of 235x235x300 and the Bambu A1/P2/X2 with 256x256x256, the first consideration is to determine what the cooler should be scaled down to fit. 
-Recently, Bambu Lab printers have grown quickly in popularity owing to the cost effective nature of the printers, fast print speeds and ease of use, and are found almost ubiquitously in workshops around the world, hence the choice to design the V3 cooler to fit a 256x256x256 bed.
 
 
 ## Reducing Part Count and Printer Compatibility
@@ -109,7 +95,7 @@ As a result, one of the first design decisions was determining the target build 
 
 In recent years, Bambu Lab printers have become increasingly popular due to their relatively low cost, high print speeds, reliability, and ease of use. As a result, they are now commonly found in universities, maker-spaces, workshops, and small manufacturing facilities around the world.
 For this reason, the V3 cooler was designed around the constraints of a 256 × 256 × 256 mm build volume, allowing it to be manufactured on the majority of modern Bambu Lab printers while still remaining compatible with many other desktop FDM systems.
-To achieve this, the cooler footprint was reduced from 270 × 270 mm to 253 × 253 mm, allowing the major sub-assemblies to fit within the 256 × 256 mm build volume of common desktop 3D printers.
+To achieve this, the cooler footprint was reduced from 270 × 270 mm to 253 × 253 mm.
 
 The internal carousel dimensions were maintained wherever possible to preserve vaccine storage capacity and ensure compatibility with the existing ice-pack system. Maintaining compatibility with existing components was considered important in order to minimise redesign work and allow direct comparison with previous iterations of the cooler.
 
