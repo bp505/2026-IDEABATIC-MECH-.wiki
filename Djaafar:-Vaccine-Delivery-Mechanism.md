@@ -10,3 +10,5 @@ After discussing SMILE with our partner Kitty, a few key problems were mentioned
 To tackle these problems, we decided to work on the vaccine delivery mechanism. Ensuring vaccines remain viable at the point of administration is as critical as keeping them cold during transit. A poorly designed access mechanism can undermine an otherwise well-insulated carrier, leaving lids open too long, making retrieval cumbersome, or allowing warm air to infiltrate the device. In particular, I was concerned about making the access point airtight, and self-closing, whilst being easy to access and use.
 ## Exploration
 We researched different ways of accessing objects that exists, e.g. gumball machines, lipstick screw mechanism, pez dispenser, fridge etc. and drew many concept sketches of different delivery mechanisms. Out of these we drew improved sketches of some of the designs.
+<img width="264" height="348" alt="image" src="https://github.com/user-attachments/assets/4a81d3fc-8eae-4764-93b5-fbeb1ac58f59" />
+
