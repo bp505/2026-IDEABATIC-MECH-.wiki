@@ -37,10 +37,5 @@ Throughout the redesign process, significant consideration was given not only to
 
 
 
-# General Context
-
-
-
-
 # Sustainable Development Goals
 # Project management
