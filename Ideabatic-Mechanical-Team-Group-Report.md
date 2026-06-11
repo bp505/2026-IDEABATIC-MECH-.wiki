@@ -38,4 +38,25 @@ Throughout the redesign process, significant consideration was given not only to
 
 
 # Sustainable Development Goals
+
+In addition to the technical requirements, we decided to assess our project in relation to the United Nations Sustainable Development Goals (SDGs). The design contributes to several goals through its support of reliable vaccine distribution, improved healthcare access, and innovative engineering solutions.
+
+## Sustainable Development Goals
+
+### SDG 3: Good Health and Well-Being
+
+The vaccine carrier helps maintain vaccines at the correct temperatures during transport, ensuring they remain effective and safe for use. By reducing vaccine spoilage and wastage, the design supports reliable immunisation programmes and improves access to life-saving vaccines in rural communities. This contributes to disease prevention and better health outcomes in areas with limited healthcare infrastructure.
+
+### SDG 8: Decent Work and Economic Growth
+
+The improved usability features, including the ergonomic handle, intuitive carousel system, and simplified vaccine dispensing process, make the carrier easier and more efficient for healthcare workers to use. Faster and safer vaccine delivery enables healthcare staff to serve more patients while reducing vaccine wastage, improving both productivity and resource efficiency.
+
+### SDG 9: Industry, Innovation and Infrastructure
+
+The project incorporates innovative engineering solutions such as the rotating carousel mechanism, redesigned external casing, and additive manufacturing techniques. These improvements strengthen healthcare infrastructure by enabling reliable vaccine transport in challenging environments and demonstrate how engineering innovation can address real-world healthcare challenges.
+
+### SDG 10: Reduced Inequalities
+
+The vaccine carrier improves access to essential healthcare services for people living in remote and underserved communities. By supporting reliable cold-chain transport, the design helps ensure rural populations receive the same quality of vaccination services as those in urban areas, contributing to more equitable healthcare access.
+
 # Project management
