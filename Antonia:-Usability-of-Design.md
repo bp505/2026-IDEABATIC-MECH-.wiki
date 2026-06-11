@@ -2,6 +2,8 @@
 **Author:** Antonia Maraiyesa
 
 ---
+# 1. Overview
+
 
 # 2. User Requirements Analysis
 
@@ -158,9 +160,6 @@ The bayonet lock mechanism provided a compromise between rapid access and secure
 
 The generated concepts were evaluated using a decision matrix against criteria derived from project requirements.
 
-<img width="960" height="540" alt="turner concepts" src="https://github.com/user-attachments/assets/59047393-6720-420d-8a01-98bc0a1f1572" />
-
-
 ### Evaluation Table
 
 ### Lid Concept Evaluation Matrix
@@ -274,7 +273,7 @@ The carrying and attachment system was designed to support transportation in rem
 
 A range of carrying and attachment concepts were explored to investigate different methods of transporting the vaccine carrier and integrating additional equipment.
 
-![Carrying Concepts](images/carrying_concepts.png)
+<img width="960" height="540" alt="backpack concepts" src="https://github.com/user-attachments/assets/fee5b5a5-75d1-4449-8084-af7af06b9011" />
 
 ### Concept 1
 
@@ -310,7 +309,7 @@ The carrying concepts were assessed against the project requirements using a str
 
 ### Selected Concept
 
-Describe chosen carrying concept.
+If there were time then Concept 4 would have been developed further into an initial prototype.
 
 ### Justification
 
@@ -320,11 +319,11 @@ The selected carrying concept offered the strongest balance between user comfort
 
 Physical prototyping was considered during the development process. However, several of the usability-focused components, including the lid mechanism, carousel interface, and carrying system, were dependent on dimensions and interfaces that were still being refined by other members of the mechanical sub-team.
 
-As a result, there was a significant risk that prototypes produced during this stage would become obsolete following subsequent design changes. Development effort was therefore directed towards concept generation, CAD development, usability assessment, and integration planning. This approach ensured that design decisions could be validated and refined before committing resources to physical prototyping.
+As a result, there was a significant risk that prototypes produced during this stage would become obsolete following subsequent design changes. Development effort was therefore directed towards concept generation, CAD development, usability assessment and integration planning. This approach ensured that design decisions could be validated and refined before committing resources to physical prototyping and we coudl end up with a useful prototype created.
 
 Future work should focus on producing and testing physical prototypes once the surrounding assembly geometry has been finalised.
 
-# Repository Contents
+# EDIT THIS: Repository Contents
 
 The files associated with the usability development work are stored within the project repository. These files document the concept generation, evaluation process, CAD development, and final design recommendations relating to user interaction with the vaccine carrier.
 
@@ -354,8 +353,6 @@ Several designs were not physically prototyped during this phase of the project 
 
 ## Guidance for Future Development
 
-Future teams should begin by reviewing the concept evaluation matrices before modifying the final CAD models. These documents provide the design rationale behind each selected concept and highlight the trade-offs considered during development.
-
 Once the wider assembly geometry has been finalised, the selected concepts should be physically prototyped and subjected to usability testing, ergonomic assessment, and integration testing to validate the assumptions made during the design phase.
 
 # Future Work
@@ -365,17 +362,6 @@ While the proposed usability concepts have been developed and evaluated through 
 The most significant next step is physical prototyping and user testing. Several of the concepts developed during this work, including the bayonet lock lid, carousel indexing system, and carrying attachments, were dependent on interfaces with other components of the vaccine carrier that were still undergoing development. As a result, effort was focused on concept generation, CAD development, and design evaluation rather than manufacturing prototypes that may have become obsolete following later design changes.
 
 Future work should therefore focus on validating the selected concepts through physical prototyping and user-centred testing. This would allow the assumptions made during the design process to be assessed in realistic operating conditions and provide valuable feedback for further refinement.
-
-## Recommended Development Activities
-
-- Physical prototyping of the selected lid mechanism
-- Validation of carousel indexing and tactile feedback features
-- Ergonomic assessment of carrying and attachment systems
-- User testing with healthcare workers or representative users
-- Evaluation of operation while wearing gloves
-- Assessment of user error rates during vaccine retrieval tasks
-- Refinement of design-for-disassembly features
-- Integration testing with the final vaccine carrier assembly
 
 ## Manufacturing Considerations
 
@@ -391,9 +377,7 @@ Ultimately, the concepts presented within this report provide a foundation for f
 
 # Lessons Learned
 
-Several important lessons were identified throughout the design process.
-
-The project reinforced the importance of user-centred design when developing engineering solutions. Focusing on the needs of healthcare workers helped ensure that concepts were evaluated not only on technical performance but also on usability, accessibility, and ease of operation in demanding environments.
+The project reinforced to me the importance of user-centred design when developing engineering solutions. Focusing on the needs of healthcare workers helped ensure that the concepts were evaluated not only on technical performance but also on usability, accessibility and ease of operation in Cameroon.
 
 The concept generation process also highlighted the value of exploring a wide range of solutions before committing to a final design direction. Developing multiple concepts enabled design trade-offs to be identified early and provided stronger justification for final design decisions.
 
