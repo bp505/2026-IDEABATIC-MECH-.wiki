@@ -70,7 +70,7 @@ Communication was maintained through WhatsApp, GitHub, Google Drive and regular 
 
 The project also inherited CAD models and physical prototypes from previous years. These provided a valuable starting point and enabled progress within the four-week project duration. However, they also introduced the risk of design fixation and occasionally made it difficult to identify clear ownership of different design elements. Access to physical prototypes was also limited at times, as one prototype was frequently required by the thermal team for testing. Fortunately, alternative prototypes and CAD models remained available.
 
-<img width="410" height="420" alt="image" src="https://github.com/user-attachments/assets/b141eb3c-b961-44cd-85b4-b7bb31200315" />
+<img width="410" height="470" alt="image" src="https://github.com/user-attachments/assets/b141eb3c-b961-44cd-85b4-b7bb31200315" />
 
 Regular communication with Kitty Liao was particularly valuable. Discussions with the project partner helped the team focus on identifying the underlying problems rather than immediately proposing solutions. This led to the development of several specific design motivations, such as reducing user error, improving vaccine retrieval and simplifying operation in stressful environments. Future iterations would benefit from even greater involvement of primary users, particularly healthcare workers who regularly operate vaccine delivery systems. Direct user feedback would provide valuable insight into usability and workflow, ensuring engineering decisions are driven by real-world needs rather than assumptions.
 
