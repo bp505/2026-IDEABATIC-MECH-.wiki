@@ -162,7 +162,7 @@ Unlike the V2 design, which relied on shell flexibility and load transfer into t
 
 
 
-To identify the most suitable material for the V3 cooler, a comparative material analysis was undertaken (with the help of Chat Gpt, but independently poof read and verified by human!) 
+To identify the most suitable material for the V3 cooler, a comparative material analysis was undertaken (with the help of Ai, but independently poof read and verified by a human!) 
 
 
 [Material selection for 3D.pdf](https://github.com/user-attachments/files/28799536/Material.selection.for.3D.pdf)
