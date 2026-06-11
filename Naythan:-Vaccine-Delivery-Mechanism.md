@@ -1,7 +1,3 @@
-_Author: Naythan Win Aung_
-
-# Vaccine Retrieval Mechanism Development for SMILE GO
-
 **Author:** Naythan Win Aung  
 **Collaborators:** Djaafar Saad-Saoud  
 **Project:** IDEABATIC / SMILE GO  
