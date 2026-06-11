@@ -6,7 +6,8 @@ Healthcare workers in rural sub-Saharan Africa routinely travel for many hours o
 
 Ideabatic developed SMILE (SMart Last-mILE cooling system) to address these shortcomings directly. Our project contributes to the continued development of SMILE, building on the work of previous Cambridge engineering teams.
 
-<img width="948" height="1431" alt="image" src="https://github.com/user-attachments/assets/4a2d956a-5084-44f7-9f1e-f19b4facb5ef" />
+<img width="226" height="245" alt="image" src="https://github.com/user-attachments/assets/75dba52a-dae7-4ad3-800e-9eeee21af380" />
+
 
 
 
