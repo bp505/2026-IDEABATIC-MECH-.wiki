@@ -30,7 +30,7 @@ Some time was dedicated to relearning SolidWorks prior to beginning CAD work. To
 A key constraint identified at this stage was that 3D printing requires each layer to be supported by material below it, meaning overhanging geometry cannot be produced without support structures. This imposes significant constraints on design geometry and must be considered from the outset of any CAD work.
 The first print was unsuccessful due to a nozzle clog, resulting in a failed and unusable part. Clearing the clog and restarting the print represented a significant time cost, as each print run takes considerable time to complete. The second print was successful and produced a usable component.
 
-<img width="418" height="187" alt="image" src="https://github.com/user-attachments/assets/412babf8-d8b4-4011-bcf6-63addc28ed9c" />
+<img width="836" height="374" alt="image" src="https://github.com/user-attachments/assets/412babf8-d8b4-4011-bcf6-63addc28ed9c" />
 
 ## Magnetic Flap Mechanism
 The magnetic flap design was selected for further development based on its evaluation score of 12/15 - the highest of all designs considered. Its key advantages are strong thermal insulation, self-closing action under the combined effect of torsional springs and gravity, and an airtight seal achieved through a rubber gasket and magnetic strip closure.
