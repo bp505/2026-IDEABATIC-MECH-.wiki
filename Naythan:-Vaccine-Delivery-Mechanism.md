@@ -206,7 +206,7 @@ The relevant files for this work are stored in the project repository. The exact
 
 | Folder / File | Description |
 |---|---|
-| `20260610-Naythan_Lantern_Design` | CAD files for the final SMILE GO assembly and lantern caddy mechanism. |
+| `20260610-Naythan_Lantern_Design.zip` | CAD files for the final SMILE GO assembly and lantern caddy mechanism - zipped and ready for download. |
 | `Interim/` | Interim presentation material showing earlier concept development and design evaluation. |
 | `Proposal/` | Initial project proposal, early design criteria and team division. |
 
