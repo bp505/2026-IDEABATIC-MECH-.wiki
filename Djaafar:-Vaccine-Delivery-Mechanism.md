@@ -70,3 +70,14 @@ Following this, I measured and cut out the rubber sheeting for both components i
 <img width="826" height="280" alt="image" src="https://github.com/user-attachments/assets/e9db4ae5-608a-499e-9740-5b9b040375a5" />
 
 The top surface of my 3D print features two small holes designed to insert torsional springs. . The appropriate angle to use would be 45° as 90° is the rest position. I would have liked to print a combination of the lid with my access mechanism to be able to test the different spring diameters and select the most appropriate spring to ensure it self-closes well but remains easy to open. However, such a print would take approximately a day, and there was a bottleneck with access to 3D printers at this stage, so I was unable to print this combination.
+
+<img width="800" height="538" alt="image" src="https://github.com/user-attachments/assets/e866b82e-30fa-4a95-96b5-91091a3d46ad" />
+
+The total costing for my entire door mechanism is shown below.
+| Component | Cost |
+|---|---|
+| 3D print | £3.00 |
+| Springs | £0.44 |
+| Magnetic material | £2.10 |
+| Rubber sheeting | £1.20 |
+| **Total** | **£6.74** |
