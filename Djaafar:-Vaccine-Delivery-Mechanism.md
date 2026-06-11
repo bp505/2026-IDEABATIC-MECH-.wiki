@@ -11,5 +11,4 @@ To tackle these problems, we decided to work on the vaccine delivery mechanism. 
 ## Exploration
 We researched different ways of accessing objects that exists, e.g. gumball machines, lipstick screw mechanism, pez dispenser, fridge etc. and drew many concept sketches of different delivery mechanisms. Out of these we drew improved sketches of some of the designs.
 
-<img width="396" height="522" alt="image" src="https://github.com/user-attachments/assets/4a81d3fc-8eae-4764-93b5-fbeb1ac58f59" />
-
+<img width="264" height="348" alt="image" src="https://github.com/user-attachments/assets/8803758d-a98d-49c3-8b73-ecc20091c04d" />
