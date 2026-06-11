@@ -46,3 +46,6 @@ Fridge door seal gaskets are soft to compress and conform to imperfections. Insi
 Initially, my design involved placing magnetic strips on the top flap and a ferrous material, such as a steel frame or adhesive backed steel strips, on the bottom flap. However, to improve the attraction, I updated my design to utilise magnets on both sides, so that there is a north-south pole matched pair of magnetic strips.
 As I was investigating how to make the rubber gasket, I came across silicone caulk. It is possible to make a negative mould out of PLA, then coating the inside with a mould release agent, simply using household items like Vaseline or cooking spray, then using 100% silicone caulk and smoothing flat with a scraper, and letting it cure overnight into a squishy rubber gasket. However, when looking at the dimensions of my gasket, it is far too small to make in this way. It is hard to get 1mm thick consistently around the entire surface and to make the compressed hourglass shape.
 
+<img width="290" height="259" alt="image" src="https://github.com/user-attachments/assets/66a68139-587a-4b6c-bd91-79243a1d8c65" />
+
+
