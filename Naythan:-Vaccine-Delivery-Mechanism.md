@@ -150,7 +150,7 @@ The main advantage was that it challenged the need for a conventional side door.
 
 It was also attractive because it required no springs, hinges or complex assemblies, reducing both part count and potential failure points. Similar lift-out retrieval systems were identified in larger medical storage products, suggesting the interaction was already familiar in healthcare contexts. The design question then became whether this principle could be scaled down and integrated into the SMILE GO cooler.
 
-<img width="407" height="592" alt="image" src="https://github.com/user-attachments/assets/ccd57425-5f47-494e-bd3a-86aefec8c0fe" />
+<img width="407" height="485" alt="image" src="https://github.com/user-attachments/assets/ccd57425-5f47-494e-bd3a-86aefec8c0fe" />
 
 ### Rapid Prototype Validation
 
@@ -164,7 +164,7 @@ This stage also highlighted the importance of material choice. Standard PLA felt
 
 ### CAD Development
 
-<img width="800" height="565" alt="image" src="https://github.com/user-attachments/assets/91c8043a-3f12-444e-a3e1-688ee61bab00" />
+<img width="900" height="490" alt="image" src="https://github.com/user-attachments/assets/91c8043a-3f12-444e-a3e1-688ee61bab00" />
 
 Following proof-of-concept testing, I developed the lantern caddy in CAD and integrated it with the existing carousel architecture. The handle was incorporated directly into the carousel, reducing the need for additional components and simplifying assembly.
 
