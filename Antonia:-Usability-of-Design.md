@@ -240,8 +240,6 @@ A range of carrying and attachment concepts were explored to investigate differe
 
 The carrying concepts were assessed against the project requirements using a structured evaluation process.
 
-![Carrying Selection Matrix](images/carrying_selection_matrix.png)
-
 ### Evaluation Criteria
 
 - Ergonomics
@@ -266,31 +264,11 @@ As a result, there was a significant risk that prototypes produced during this s
 
 Future work should focus on producing and testing physical prototypes once the surrounding assembly geometry has been finalised.
 
-# EDIT THIS: Repository Contents
+# Repository Contents
 
 The files associated with the usability development work are stored within the project repository. These files document the concept generation, evaluation process, CAD development, and final design recommendations relating to user interaction with the vaccine carrier.
 
 Future teams should use the files listed below as the primary reference when developing, validating, or refining the usability aspects of the design.
-
-| Folder / File | Description |
-|---------------|-------------|
-| `Usability/Concept Development/` | Initial concept sketches and design exploration for lid mechanisms, carousel interfaces, and carrying systems. |
-| `Usability/Concept Evaluation/` | Decision matrices, trade-off analyses, and concept selection documentation used to evaluate alternative design solutions. |
-| `Usability/CAD Models/` | CAD models developed for the selected lid, carousel, and carrying system concepts. These models represent the latest stage of design development completed during this project. |
-| `Usability/Renders/` | CAD renders and visualisations used throughout concept evaluation and design reviews. |
-| `Interim/` | Interim presentation material documenting earlier stages of concept development and evaluation. |
-| `Proposal/` | Initial project proposal, design requirements, stakeholder needs, and project objectives. |
-
-## CAD Files
-
-The CAD models produced as part of this work were developed to evaluate concept feasibility, user interaction, ergonomics, and integration with the wider vaccine carrier assembly.
-
-The primary CAD outputs include:
-
-- Bayonet lock lid mechanism
-- Carousel indexing concepts
-- Carrying and attachment system concepts
-- Integrated usability-focused assembly components
 
 Several designs were not physically prototyped during this phase of the project as they remained dependent on interfaces and dimensions that were undergoing development within other subsystems of the vaccine carrier. Consequently, development effort was focused on concept refinement, CAD modelling, and usability evaluation to ensure compatibility with the evolving system architecture.
 
