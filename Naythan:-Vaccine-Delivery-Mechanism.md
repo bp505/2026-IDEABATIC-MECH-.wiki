@@ -172,7 +172,7 @@ The CAD model was designed around the constraints of the wider SMILE GO system, 
 
 ### Final Design
 
-<img width="1181" height="567" alt="image" src="https://github.com/user-attachments/assets/cbdd34c6-eb19-48f2-91c1-7f61e07e307a" />
+<img width="800" height="380" alt="image" src="https://github.com/user-attachments/assets/aaed8730-a580-4d87-b66a-5cca61f5fe50" />
 
 The final prototype integrated the handle directly into the carousel, creating one clear user interaction point. The mechanism naturally returns to its closed position under gravity, removing the need for springs and reducing mechanical complexity.
 
