@@ -26,7 +26,7 @@ PLA is relatively brittle and has poor impact resistance compared to engineering
 To avoid brittle fracture, the V2 design relied on thin walls to transfer impacts into the insulation foam.
 Repeated impacts can damage the insulation foam, reducing the service life of the cooler.
 
-<img width="492" height="397" alt="IMG_7433(2)" src="https://github.com/user-attachments/assets/a7509b1f-7160-49f7-a7bf-9857269f5117" />
+<img width="400" height="450" alt="IMG_7433(2)" src="https://github.com/user-attachments/assets/a7509b1f-7160-49f7-a7bf-9857269f5117" />
 
 Increasing wall thickness improves stiffness but can cause the shell to crack under larger impacts.
 
@@ -76,10 +76,11 @@ Increase product robustness and service life.
 Maintain compatibility with the existing thermal architecture and vaccine storage system.
 
 
-The primary modifications were to integrate the seperate components into 3 primary subassemblies, the upper, lower, and carousel tp reduce the compexity of the manufacture of the product, and elimanate the need of extre fasteners and tools. 
+The primary modifications were to integrate the separate components into 3 primary sub=assemblies, the upper, lower, and carousel to reduce the complexity of the manufacture of the product, and eliminate the need of extra fasteners and tools. 
 
-this however lead to drawbacks regarding the physical footprint of the model, The V2 cooler has a footprint of 280x280 which execeds the maximum print bed size of many commonly avalable printers, e.g the Creality Ender Ender 3 / ender 5 with a bed size of 235x235x300 and the Bambu A1/P2/X2 with  256x256x256, the first consideration is to determine what the cooler should be scaled down to fit. 
-Recently, Bambu Lab printers have grwon quickly in popularity owing to the cost effective nature of the printers, fast print speeds and ease of use, and are found almost ubiquitusly in workshops around the world, hence the choice to design the V3 cooler to fit a 256x256x256 bed.
+
+This however lead to drawbacks regarding the physical footprint of the model, The V2 cooler has a footprint of 280x280 which execeds the maximum print bed size of many commonly available printers, e.g the Creality Ender 3 / Ender 5 with a bed size of 235x235x300 and the Bambu A1/P2/X2 with 256x256x256, the first consideration is to determine what the cooler should be scaled down to fit. 
+Recently, Bambu Lab printers have grown quickly in popularity owing to the cost effective nature of the printers, fast print speeds and ease of use, and are found almost ubiquitously in workshops around the world, hence the choice to design the V3 cooler to fit a 256x256x256 bed.
 
 
 ## Reducing Part Count and Printer Compatibility
@@ -106,7 +107,7 @@ The V2 cooler has an external footprint of approximately 270 × 270 mm, which ex
 
 As a result, one of the first design decisions was determining the target build volume that the redesigned cooler should fit within.
 
-In recent years, Bambu Lab printers have become increasingly popular due to their relatively low cost, high print speeds, reliability, and ease of use. As a result, they are now commonly found in universities, makerspaces, workshops, and small manufacturing facilities around the world.
+In recent years, Bambu Lab printers have become increasingly popular due to their relatively low cost, high print speeds, reliability, and ease of use. As a result, they are now commonly found in universities, maker-spaces, workshops, and small manufacturing facilities around the world.
 For this reason, the V3 cooler was designed around the constraints of a 256 × 256 × 256 mm build volume, allowing it to be manufactured on the majority of modern Bambu Lab printers while still remaining compatible with many other desktop FDM systems.
 To achieve this, the cooler footprint was reduced from 270 × 270 mm to 253 × 253 mm, allowing the major sub-assemblies to fit within the 256 × 256 mm build volume of common desktop 3D printers.
 
@@ -120,7 +121,9 @@ The V2 cooler relied on relatively thin external walls and a series of internal 
 
 While this approach reduced the likelihood of brittle fracture of the external shell, it also resulted in repeated loading of the insulation material. Over time, compression and degradation of the foam could reduce the durability and service life of the cooler. This was considered an undesirable failure mode for a product intended for repeated field use. As a result, the V3 design adopted a different structural philosophy. Rather than relying on the insulation foam as a load-bearing component, the external shell was redesigned to absorb and distribute the majority of impact loads.
 
-<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/0c2bb567-9b2e-4a2e-a70d-9d47719b720d" />
+The wall thickness was increased from 1 mm to 3 mm and the internal web structure was replaced with reinforcing ribs. The ribbed structure provides improved stiffness and resistance to deformation while maintaining a relatively low mass. In addition, the thicker shell improves impact resistance and reduces reliance on the insulation foam as a structural element.
+
+<img width="400" height="450" alt="image" src="https://github.com/user-attachments/assets/03d922ad-637a-4d5c-846f-951f07d2fa5e" />
 
 <img width="400" height="450" alt="image" src="https://github.com/user-attachments/assets/d1f7aad2-2527-4ff0-aed4-10d1cd5324a0" />
 
@@ -144,7 +147,7 @@ This approach offered several potential advantages:
 * No layer adhesion weaknesses.
 * Better impact resistance from the use of ductile sheet materials.
 
-Following discussions with technicians in the Dyson Centre, it became clear that the approach also introduced several challenges.
+Following discussions with technicians in the Dyson Center, it became clear that the approach also introduced several challenges.
 
 Vacuum forming requires a mould to be manufactured before any parts can be produced. The available materials within the department were limited, and suitable vacuum-forming equipment was less common than desktop 3D printers. In addition, adopting this approach would require a substantial redesign of the internal structure and assembly method.
 
@@ -153,15 +156,13 @@ Given the project timescale and the goal of making the cooler as accessible as p
 Although the vacuum-forming concept was not taken forward, the investigation was still useful. It highlighted many of the limitations of FDM printing and helped guide the material selection and structural design decisions used in the final V3 cooler.
 
 
-we therefore pivoted back to 3D printed methods instead. To achieve this, the wall thickness was increased from 1 mm to 3 mm and the internal web structure was replaced with reinforcing ribs. The ribbed structure provides improved stiffness and resistance to deformation while maintaining a relatively low mass. In addition, the thicker shell improves impact resistance, reduces panel flexing during handling and assembly, and provides greater protection for the underlying insulation material.
-
 The adoption of a thicker, more structurally capable external shell introduced a new challenge: selecting a material capable of absorbing impact loads without brittle fracture while remaining suitable for low-cost manufacture using commonly available additive manufacturing processes.
 
 Unlike the V2 design, which relied on shell flexibility and load transfer into the insulation foam, the V3 shell would be required to withstand the majority of impact forces directly. Material properties such as impact resistance, environmental durability, manufacturability, UV resistance, and long-term performance therefore became critical design considerations.
 
 
 
-To identify the most suitable material for the V3 cooler, a comparative material analysis was undertaken.
+To identify the most suitable material for the V3 cooler, a comparative material analysis was undertaken (with the help of Ai, but independently poof read and verified by a human!) 
 
 
 [Material selection for 3D.pdf](https://github.com/user-attachments/files/28799536/Material.selection.for.3D.pdf)
@@ -182,6 +183,9 @@ The primary drawback of ASA is that it is more challenging to print than materia
 
 Although ASA was identified as the preferred material for the V3 cooler, manufacturing the redesigned shell proved more difficult than initially anticipated.
 
+<img width="300" height="400" alt="IMG_7423(4)" src="https://github.com/user-attachments/assets/8bd3d120-3b34-439c-8c90-3842bbbaf23e" />
+<img width="300" height="400" alt="IMG_7425(4)" src="https://github.com/user-attachments/assets/a4b9fc44-a073-44c4-8342-295e6dbfba15" />
+
 Unlike PLA and PETG, ASA generally requires an enclosed printer and good ventilation in order to produce reliable prints. The material is more susceptible to warping during printing and produces fumes which are unsuitable for poorly ventilated environments. As a result, not all of the available printers within the Engineering Department were suitable for manufacturing the redesigned components.
 
 A considerable amount of time was spent contacting technicians and visiting various laboratories and workshops across the department in search of suitable printing facilities. While several labs possessed printers capable of handling large parts, many lacked the enclosure or ventilation required for ASA printing. Conversely, some enclosed printers were available, but their build volumes were insufficient for the redesigned cooler components.
@@ -195,13 +199,13 @@ The availability of the Prusa XL ultimately allowed the redesigned components to
 
 Although a suitable printer was eventually identified within the Hopkinson Laboratory, manufacturing the cooler in ASA proved more challenging than anticipated.
 
-Compared to materials such as PLA and PETG, ASA is considerably less forgiving to print. Successful manufacture requires careful control of build plate adhesion, chamber temperature, cooling, and print settings. Large components are particularly susceptible to warping and detachment from the print bed during long print runs.
 
 The initial print attempt was unsuccessful due to the use of an incorrect build plate surface. A smooth build plate was used instead of the textured plate recommended for ASA, resulting in poor first-layer adhesion. During the print, sections of the component detached from the build plate, ultimately causing the print to fail and requiring maintenance to the printer before further attempts could be made.
 
 Following discussions with the laboratory technicians, the print setup was revised and a textured build plate was used for the second attempt. Adhesion was significantly improved and the print proceeded much more successfully.
 
 This experience highlighted one of the major drawbacks of ASA as a manufacturing material. Although it offers excellent environmental durability and mechanical performance, it requires considerably greater process control than materials such as PLA or PETG. In practice, this means that while ASA may be the technically superior material, successful manufacture is more dependent on access to suitable equipment, correct print settings, and operator experience.
+
 
 # Final Model
 
@@ -220,3 +224,4 @@ This experience highlighted one of the major drawbacks of ASA as a manufacturing
 <img width="400" height="500" alt="IMG_7480(4)" src="https://github.com/user-attachments/assets/4976aca1-d031-47e0-91e4-176edc6f39c4" />
 
 The V3 redesign successfully addressed the primary limitations identified in the V2 cooler. Part count was reduced, structural robustness was improved, assembly complexity was reduced, and a more suitable engineering polymer was selected for field deployment. While challenges were encountered during manufacture, the final design demonstrated the feasibility of producing a robust, locally manufacturable vaccine carrier using widely available additive manufacturing technologies.
+
