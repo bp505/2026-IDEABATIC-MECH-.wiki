@@ -72,6 +72,8 @@ The project also inherited CAD models and physical prototypes from previous year
 
 <img width="410" height="470" alt="image" src="https://github.com/user-attachments/assets/b141eb3c-b961-44cd-85b4-b7bb31200315" />
 
+Meeting with Kitty
+
 Regular communication with Kitty Liao was particularly valuable. Discussions with the project partner helped the team focus on identifying the underlying problems rather than immediately proposing solutions. This led to the development of several specific design motivations, such as reducing user error, improving vaccine retrieval and simplifying operation in stressful environments. Future iterations would benefit from even greater involvement of primary users, particularly healthcare workers who regularly operate vaccine delivery systems. Direct user feedback would provide valuable insight into usability and workflow, ensuring engineering decisions are driven by real-world needs rather than assumptions.
 
 Overall, the project demonstrated the importance of clear task ownership, stakeholder engagement and collaborative problem solving. Future projects would benefit from increased manufacturing resources, earlier system-level integration and continued engagement with both stakeholders and end users throughout the design process.
