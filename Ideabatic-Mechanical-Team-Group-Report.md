@@ -59,7 +59,7 @@ The project incorporates innovative engineering solutions such as the rotating c
 
 The vaccine carrier improves access to essential healthcare services for people living in remote and underserved communities. By supporting reliable cold-chain transport, the design helps ensure rural populations receive the same quality of vaccination services as those in urban areas, contributing to more equitable healthcare access.
 
-#Project Management Reflection
+# Project Management Reflection
 The IDEABATIC project adopted a largely flat team structure, with decisions made collaboratively rather than through a formal project manager. Due to the unusually large team size of seven students, the project was divided into two primary workstreams. A thermal sub-team of three students focused on cooling performance and bottle design, whilst a mechanical sub-team of four students focused on the physical product, user interaction and vaccine dispensing mechanisms.
 
 Within the mechanical team, responsibilities had to be defined very clearly to avoid duplication of effort. Ben focused on the external chassis and structural design, Antonia focused on usability and user interaction, and Djaafar and Naythan focused on vaccine dispensing mechanisms. This division reduced overlap but also meant that each subsystem was optimised individually rather than through a fully integrated design process. As the project progressed, design decisions in one area often had knock-on effects elsewhere, highlighting the challenge of coordinating a large engineering team within a short timescale.
